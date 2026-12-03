@@ -44,9 +44,10 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1903" height="898" alt="image" src="https://github.com/user-attachments/assets/2b74eaf5-90b3-4d76-950a-ca711bb9ac43" />
 
-### Name:
-### Register Number:
+### Name: MOHAN K
+### Register Number: 212225240087
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
